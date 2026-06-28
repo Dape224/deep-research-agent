@@ -1,0 +1,7 @@
+test.py
+.env
+venv/
+__pycache__/
+*.pdf
+token.json
+.streamlit/

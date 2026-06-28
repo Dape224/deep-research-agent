@@ -1,0 +1,9 @@
+langgraph
+langchain-openai
+langchain-mistralai
+firecrawl-py
+tavily-python
+streamlit
+fpdf2
+pydantic
+python-dotenv
